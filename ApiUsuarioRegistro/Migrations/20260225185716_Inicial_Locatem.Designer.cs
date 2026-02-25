@@ -12,8 +12,8 @@ using apiUsuarios.Data;
 namespace ApiUsuarioRegistro.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20260225022402_Inicial")]
-    partial class Inicial
+    [Migration("20260225185716_Inicial_Locatem")]
+    partial class Inicial_Locatem
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -45,12 +45,20 @@ namespace ApiUsuarioRegistro.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("Endereco")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("Nome")
                         .IsRequired()
                         .HasMaxLength(100)
                         .HasColumnType("nvarchar(100)");
 
                     b.Property<string>("Senha")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("TipoUsuario")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
