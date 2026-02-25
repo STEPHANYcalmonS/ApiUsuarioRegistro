@@ -1,0 +1,170 @@
+﻿:root {
+    --amarelo-locatem: #FFD100;
+    --cinza-fundo: #F9FAFB;
+    --texto-escuro: #1F2937;
+    --borda: #E5E7EB;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--cinza-fundo);
+    color: var(--texto-escuro);
+}
+
+/* Header */
+.locatem-header {
+    background-color: var(--amarelo-locatem);
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 800;
+    font-size: 22px;
+}
+
+/* Layout */
+.main-content {
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.text-center {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #6B7280;
+    font-size: 16px;
+}
+
+/* Card */
+.cartao-cadastro {
+    background: white;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Seletor Locador/Locatário */
+.perfil-selector {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.opcao-perfil {
+    flex: 1;
+    border: 2px solid var(--borda);
+    border-radius: 12px;
+    padding: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+    .opcao-perfil.ativa {
+        border-color: var(--amarelo-locatem);
+        background-color: #FFFDF2;
+    }
+
+.perfil-icon {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.perfil-info strong {
+    display: block;
+    font-size: 14px;
+}
+
+.perfil-info span {
+    font-size: 11px;
+    color: #6B7280;
+}
+
+/* Formulário */
+.input-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    background: #FDFDFD;
+    outline: none;
+}
+
+    input:focus {
+        border-color: var(--amarelo-locatem);
+    }
+
+.row {
+    display: flex;
+    gap: 12px;
+}
+
+.col {
+    flex: 1;
+}
+
+/* Botão */
+.btn-cadastrar {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--amarelo-locatem);
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+    .btn-cadastrar:hover {
+        filter: brightness(0.95);
+    }
+
+.links-footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+    .links-footer a {
+        color: var(--texto-escuro);
+        font-weight: 700;
+        text-decoration: none;
+    }
